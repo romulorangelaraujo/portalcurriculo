@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CVPro - Gerador de Currículo Gratuito | Crie seu CV Profissional</title>
+    <meta name="description"
+        content="Crie seu currículo profissional gratuitamente. Acessível para todos. Escolha entre 4 modelos e baixe seu PDF em minutos.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+
+<body>
+    <!-- Landing Page -->
+    <section class="landing" id="landing">
+        <!-- Navigation -->
+        <nav class="landing-nav">
+            <div class="container nav-container">
+                <div class="logo">
+                    <span class="logo-icon">📄</span>
+                    <span class="logo-text">CV<span class="logo-highlight">Pro</span></span>
+                </div>
+                <div class="nav-links">
+                    <a href="#features">Recursos</a>
+                    <a href="#about">Sobre</a>
+                    <a href="#contact">Contato</a>
+                    <a href="#generator" class="nav-cta">Criar Currículo</a>
+                </div>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">☰</button>
+            </div>
+        </nav>
+
+        <!-- Hero Section -->
+        <div class="hero">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <span class="hero-badge">✨ 100% Gratuito e Acessível</span>
+                    <h1 class="hero-title">Seu currículo profissional em <span class="gradient-text">minutos</span></h1>
+                    <p class="hero-description">
+                        Acreditamos que <strong>todo mundo merece uma oportunidade</strong>. Por isso, criamos uma
+                        ferramenta
+                        gratuita e acessível para você criar um currículo profissional, sem complicações e sem custos.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#generator" class="btn btn-hero-primary">
+                            🚀 Criar Meu Currículo
+                        </a>
+                        <a href="#about" class="btn btn-hero-secondary">
+                            Saiba Mais
+                        </a>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <span class="stat-number">4</span>
+                            <span class="stat-label">Modelos</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">∞</span>
+                            <span class="stat-label">Downloads</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">0</span>
+                            <span class="stat-label">Custo</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="img/hero.png" alt="Profissionais de sucesso apertando as mãos">
+                    <div class="hero-image-glow"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Features Section -->
+        <section class="features" id="features">
+            <div class="container">
+                <h2 class="section-title">Por que escolher o <span class="gradient-text">CVPro</span>?</h2>
+                <p class="section-subtitle">Simplicidade e acessibilidade para todos</p>
+
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">💰</div>
+                        <h3>100% Gratuito</h3>
+                        <p>Sem taxas escondidas, sem assinaturas. Crie quantos currículos quiser, para sempre.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">📱</div>
+                        <h3>Funciona no Celular</h3>
+                        <p>Crie seu currículo pelo smartphone. Perfeito para quem não tem computador em casa.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🔒</div>
+                        <h3>Privacidade Total</h3>
+                        <p>Seus dados nunca saem do seu dispositivo. Nenhuma informação é enviada para servidores.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">⚡</div>
+                        <h3>Rápido e Simples</h3>
+                        <p>Preencha os campos e seu PDF profissional está pronto. Sem cadastro, sem complicação.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🎨</div>
+                        <h3>4 Modelos Profissionais</h3>
+                        <p>Moderno, Europeu, Latino-Americano e Minimalista. Escolha o que combina com você.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">♿</div>
+                        <h3>Acessível para Todos</h3>
+                        <p>Desenvolvido pensando em inclusão. Interface simples e intuitiva para qualquer pessoa.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about" id="about">
+            <div class="container about-container">
+                <div class="about-image">
+                    <img src="img/success.png" alt="Pessoa celebrando sucesso profissional">
+                </div>
+                <div class="about-content">
+                    <h2 class="section-title">Nossa <span class="gradient-text">Missão</span></h2>
+                    <p class="about-text">
+                        Sabemos que encontrar um emprego pode ser desafiador, especialmente quando você não tem acesso
+                        a ferramentas pagas ou conhecimento técnico para criar um currículo profissional.
+                    </p>
+                    <p class="about-text">
+                        O <strong>CVPro</strong> nasceu com a missão de <strong>democratizar o acesso à
+                            empregabilidade</strong>.
+                        Acreditamos que um currículo bem feito não deveria custar nada. Por isso, criamos esta
+                        ferramenta
+                        totalmente gratuita e acessível.
+                    </p>
+                    <div class="about-features">
+                        <div class="about-feature">
+                            <span class="check">✓</span>
+                            <span>Sem necessidade de cadastro</span>
+                        </div>
+                        <div class="about-feature">
+                            <span class="check">✓</span>
+                            <span>Funciona offline após carregar</span>
+                        </div>
+                        <div class="about-feature">
+                            <span class="check">✓</span>
+                            <span>Suporte a múltiplas experiências</span>
+                        </div>
+                        <div class="about-feature">
+                            <span class="check">✓</span>
+                            <span>Preview em tempo real</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonial/CTA Section -->
+        <section class="cta-section">
+            <div class="container cta-container">
+                <div class="cta-content">
+                    <h2>Pronto para dar o <span class="gradient-text">próximo passo</span>?</h2>
+                    <p>Seu novo emprego pode estar a um currículo de distância. Comece agora mesmo!</p>
+                    <a href="#generator" class="btn btn-hero-primary btn-lg">
+                        🚀 Criar Meu Currículo Grátis
+                    </a>
+                </div>
+                <div class="cta-image">
+                    <img src="img/team.png" alt="Equipe celebrando conquistas">
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact" id="contact">
+            <div class="container">
+                <h2 class="section-title">Fale com o <span class="gradient-text">Desenvolvedor</span></h2>
+                <p class="section-subtitle">Dúvidas, sugestões ou quer contribuir com o projeto?</p>
+
+                <div class="contact-card">
+                    <div class="contact-icon">👨‍💻</div>
+                    <h3>Entre em Contato</h3>
+                    <p>Estamos sempre abertos para ouvir você!</p>
+                    <a href="mailto:romuloaraujo1901@gmail.com" class="contact-email">
+                        📧 romuloaraujo1901@gmail.com
+                    </a>
+                    <p class="contact-note">Respondemos em até 48 horas</p>
+                </div>
+            </div>
+        </section>
+    </section>
+
+    <!-- Generator Section -->
+    <section class="generator-section" id="generator">
+        <!-- Header -->
+        <header class="header">
+            <div class="container">
+                <a href="#landing" class="back-link">← Voltar ao Início</a>
+                <div class="logo">
+                    <span class="logo-icon">📄</span>
+                    <span class="logo-text">CV<span class="logo-highlight">Pro</span></span>
+                </div>
+                <p class="header-subtitle">Crie seu currículo profissional gratuitamente</p>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main">
+            <div class="container">
+                <div class="content-wrapper">
+                    <!-- Form Section -->
+                    <section class="form-section">
+                        <div class="form-card">
+                            <!-- Template Selector -->
+                            <div class="template-selector">
+                                <h2 class="selector-title">Escolha seu Modelo</h2>
+                                <div class="template-grid">
+                                    <div class="template-option active" data-template="moderno">
+                                        <div class="template-preview moderno-preview">
+                                            <div class="mini-header"></div>
+                                            <div class="mini-content">
+                                                <div class="mini-line"></div>
+                                                <div class="mini-line short"></div>
+                                            </div>
+                                        </div>
+                                        <span class="template-name">Moderno</span>
+                                        <span class="template-desc">Com perfil e interesses</span>
+                                    </div>
+                                    <div class="template-option" data-template="europeu">
+                                        <div class="template-preview europeu-preview">
+                                            <div class="mini-sidebar"></div>
+                                            <div class="mini-main">
+                                                <div class="mini-line"></div>
+                                                <div class="mini-line"></div>
+                                            </div>
+                                        </div>
+                                        <span class="template-name">Europeu</span>
+                                        <span class="template-desc">Padrão Europass</span>
+                                    </div>
+                                    <div class="template-option" data-template="latinoamericano">
+                                        <div class="template-preview latino-preview">
+                                            <div class="mini-header-full"></div>
+                                            <div class="mini-sections">
+                                                <div class="mini-line"></div>
+                                                <div class="mini-line"></div>
+                                                <div class="mini-line short"></div>
+                                            </div>
+                                        </div>
+                                        <span class="template-name">Latino-Americano</span>
+                                        <span class="template-desc">Tradicional completo</span>
+                                    </div>
+                                    <div class="template-option" data-template="minimalista">
+                                        <div class="template-preview mini-preview">
+                                            <div class="mini-center-name"></div>
+                                            <div class="mini-line-center"></div>
+                                            <div class="mini-line-center short"></div>
+                                        </div>
+                                        <span class="template-name">Minimalista</span>
+                                        <span class="template-desc">Clean e elegante</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Progress Steps -->
+                            <div class="progress-bar">
+                                <div class="progress-step active" data-step="1">
+                                    <span class="step-number">1</span>
+                                    <span class="step-label">Dados</span>
+                                </div>
+                                <div class="progress-step" data-step="2">
+                                    <span class="step-number">2</span>
+                                    <span class="step-label">Formação</span>
+                                </div>
+                                <div class="progress-step" data-step="3">
+                                    <span class="step-number">3</span>
+                                    <span class="step-label">Experiência</span>
+                                </div>
+                                <div class="progress-step" data-step="4">
+                                    <span class="step-number">4</span>
+                                    <span class="step-label">Habilidades</span>
+                                </div>
+                                <div class="progress-step" data-step="5">
+                                    <span class="step-number">5</span>
+                                    <span class="step-label">Perfil</span>
+                                </div>
+                            </div>
+
+                            <form id="resumeForm">
+                                <!-- Step 1: Dados Pessoais -->
+                                <div class="form-step active" data-step="1">
+                                    <h2 class="step-title">Dados Pessoais</h2>
+
+                                    <div class="form-group">
+                                        <label for="fullName">Nome Completo *</label>
+                                        <input type="text" id="fullName" name="fullName" placeholder="João da Silva"
+                                            required>
+                                    </div>
+
+                                    <div class="form-row">
+                                        <div class="form-group">
+                                            <label for="email">E-mail *</label>
+                                            <input type="email" id="email" name="email" placeholder="joao@email.com"
+                                                required>
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="phone">Telefone *</label>
+                                            <input type="tel" id="phone" name="phone" placeholder="(11) 99999-9999"
+                                                required>
+                                        </div>
+                                    </div>
+
+                                    <div class="form-group">
+                                        <label for="address">Endereço Completo</label>
+                                        <input type="text" id="address" name="address"
+                                            placeholder="Rua Example, 123 - São Paulo, SP">
+                                    </div>
+
+                                    <div class="form-row">
+                                        <div class="form-group">
+                                            <label for="linkedin">LinkedIn</label>
+                                            <input type="url" id="linkedin" name="linkedin"
+                                                placeholder="linkedin.com/in/seu-perfil">
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="portfolio">Portfolio/Site</label>
+                                            <input type="url" id="portfolio" name="portfolio"
+                                                placeholder="seusite.com.br">
+                                        </div>
+                                    </div>
+
+                                    <div class="form-group">
+                                        <label for="nationality">Nacionalidade</label>
+                                        <input type="text" id="nationality" name="nationality"
+                                            placeholder="Brasileiro(a)">
+                                    </div>
+
+                                    <div class="form-row">
+                                        <div class="form-group">
+                                            <label for="birthDate">Data de Nascimento</label>
+                                            <input type="date" id="birthDate" name="birthDate">
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="maritalStatus">Estado Civil</label>
+                                            <select id="maritalStatus" name="maritalStatus">
+                                                <option value="">Selecione...</option>
+                                                <option value="Solteiro(a)">Solteiro(a)</option>
+                                                <option value="Casado(a)">Casado(a)</option>
+                                                <option value="Divorciado(a)">Divorciado(a)</option>
+                                                <option value="Viúvo(a)">Viúvo(a)</option>
+                                                <option value="União Estável">União Estável</option>
+                                            </select>
+                                        </div>
+                                    </div>
+
+                                    <div class="form-group">
+                                        <label for="objective">Objetivo Profissional *</label>
+                                        <textarea id="objective" name="objective" rows="3"
+                                            placeholder="Descreva brevemente seus objetivos profissionais..."
+                                            required></textarea>
+                                    </div>
+
+                                    <div class="form-group">
+                                        <label for="summary">Resumo Profissional</label>
+                                        <textarea id="summary" name="summary" rows="4"
+                                            placeholder="Breve resumo sobre você, suas principais qualificações e diferenciais..."></textarea>
+                                    </div>
+                                </div>
+
+                                <!-- Step 2: Formação -->
+                                <div class="form-step" data-step="2">
+                                    <h2 class="step-title">Formação Acadêmica</h2>
+
+                                    <div id="educationContainer">
+                                        <div class="education-item">
+                                            <div class="form-group">
+                                                <label>Nível</label>
+                                                <select name="eduLevel[]">
+                                                    <option value="">Selecione...</option>
+                                                    <option value="Ensino Médio">Ensino Médio</option>
+                                                    <option value="Técnico">Técnico</option>
+                                                    <option value="Tecnólogo">Tecnólogo</option>
+                                                    <option value="Bacharelado">Bacharelado</option>
+                                                    <option value="Licenciatura">Licenciatura</option>
+                                                    <option value="Pós-Graduação">Pós-Graduação</option>
+                                                    <option value="MBA">MBA</option>
+                                                    <option value="Mestrado">Mestrado</option>
+                                                    <option value="Doutorado">Doutorado</option>
+                                                </select>
+                                            </div>
+                                            <div class="form-group">
+                                                <label>Curso *</label>
+                                                <input type="text" name="eduCourse[]"
+                                                    placeholder="Ex: Administração de Empresas" required>
+                                            </div>
+                                            <div class="form-group">
+                                                <label>Instituição *</label>
+                                                <input type="text" name="eduInstitution[]"
+                                                    placeholder="Ex: Universidade de São Paulo" required>
+                                            </div>
+                                            <div class="form-row">
+                                                <div class="form-group">
+                                                    <label>Início</label>
+                                                    <input type="month" name="eduStart[]">
+                                                </div>
+                                                <div class="form-group">
+                                                    <label>Conclusão</label>
+                                                    <input type="month" name="eduEnd[]">
+                                                    <label class="checkbox-label">
+                                                        <input type="checkbox" name="eduCurrent[]"> Em andamento
+                                                    </label>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <button type="button" class="btn-add" id="addEducation">
+                                        <span>+</span> Adicionar Formação
+                                    </button>
+                                </div>
+
+                                <!-- Step 3: Experiência -->
+                                <div class="form-step" data-step="3">
+                                    <h2 class="step-title">Experiência Profissional</h2>
+
+                                    <div class="info-box">
+                                        <span class="info-icon">💼</span>
+                                        <p>Adicione todas as suas experiências profissionais. <strong>Clique no botão
+                                                abaixo</strong> para adicionar mais experiências.</p>
+                                    </div>
+
+                                    <div id="experienceContainer">
+                                        <div class="experience-item">
+                                            <div class="item-header-badge">Experiência 1</div>
+                                            <div class="form-group">
+                                                <label>Cargo/Função *</label>
+                                                <input type="text" name="expPosition[]"
+                                                    placeholder="Ex: Analista de Marketing" required>
+                                            </div>
+                                            <div class="form-group">
+                                                <label>Empresa/Organização *</label>
+                                                <input type="text" name="expCompany[]"
+                                                    placeholder="Ex: Empresa XYZ Ltda" required>
+                                            </div>
+                                            <div class="form-group">
+                                                <label>Localização</label>
+                                                <input type="text" name="expLocation[]" placeholder="Ex: São Paulo, SP">
+                                            </div>
+                                            <div class="form-row">
+                                                <div class="form-group">
+                                                    <label>Data de Início</label>
+                                                    <input type="month" name="expStart[]">
+                                                </div>
+                                                <div class="form-group">
+                                                    <label>Data de Término</label>
+                                                    <input type="month" name="expEnd[]">
+                                                    <label class="checkbox-label">
+                                                        <input type="checkbox" name="expCurrent[]"> Trabalho Atual
+                                                    </label>
+                                                </div>
+                                            </div>
+                                            <div class="form-group">
+                                                <label>Descrição das Atividades e Conquistas</label>
+                                                <textarea name="expDescription[]" rows="4"
+                                                    placeholder="Descreva suas principais atividades, responsabilidades e conquistas neste cargo..."></textarea>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <button type="button" class="btn-add btn-add-highlight" id="addExperience">
+                                        <span>+</span> Adicionar Nova Experiência
+                                    </button>
+                                </div>
+
+                                <!-- Step 4: Habilidades -->
+                                <div class="form-step" data-step="4">
+                                    <h2 class="step-title">Habilidades e Idiomas</h2>
+
+                                    <div class="form-group">
+                                        <label for="skills">Habilidades Técnicas</label>
+                                        <textarea id="skills" name="skills" rows="3"
+                                            placeholder="Ex: Excel Avançado, Photoshop, Python, Gestão de Projetos..."></textarea>
+                                        <small>Separe as habilidades por vírgula</small>
+                                    </div>
+
+                                    <div class="form-group">
+                                        <label for="softSkills">Competências Comportamentais</label>
+                                        <textarea id="softSkills" name="softSkills" rows="3"
+                                            placeholder="Ex: Liderança, Comunicação, Trabalho em Equipe, Resolução de Problemas..."></textarea>
+                                        <small>Separe as competências por vírgula</small>
+                                    </div>
+
+                                    <h3 class="subsection-title">Idiomas</h3>
+                                    <div id="languagesContainer">
+                                        <div class="language-item">
+                                            <div class="form-row">
+                                                <div class="form-group">
+                                                    <label>Idioma</label>
+                                                    <input type="text" name="language[]" placeholder="Ex: Inglês">
+                                                </div>
+                                                <div class="form-group">
+                                                    <label>Nível</label>
+                                                    <select name="languageLevel[]">
+                                                        <option value="">Selecione...</option>
+                                                        <option value="Básico">Básico</option>
+                                                        <option value="Intermediário">Intermediário</option>
+                                                        <option value="Avançado">Avançado</option>
+                                                        <option value="Fluente">Fluente</option>
+                                                        <option value="Nativo">Nativo</option>
+                                                    </select>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <button type="button" class="btn-add" id="addLanguage">
+                                        <span>+</span> Adicionar Idioma
+                                    </button>
+
+                                    <div class="form-group">
+                                        <label for="courses">Cursos e Certificações</label>
+                                        <textarea id="courses" name="courses" rows="3"
+                                            placeholder="Ex: Curso de Marketing Digital (2023), Certificação PMP..."></textarea>
+                                    </div>
+                                </div>
+
+                                <!-- Step 5: Perfil e Interesses -->
+                                <div class="form-step" data-step="5">
+                                    <h2 class="step-title">Perfil e Interesses</h2>
+
+                                    <div class="info-box">
+                                        <span class="info-icon">💡</span>
+                                        <p>Esta seção é especialmente importante para o modelo <strong>Moderno</strong>.
+                                            Destaque sua personalidade!</p>
+                                    </div>
+
+                                    <h3 class="subsection-title">Interesses</h3>
+
+                                    <div class="form-group">
+                                        <label for="careerInterests">Interesses de Carreira</label>
+                                        <textarea id="careerInterests" name="careerInterests" rows="2"
+                                            placeholder="Ex: Análise de Dados, Gestão de Projetos, Inovação..."></textarea>
+                                        <small>Áreas profissionais que te interessam</small>
+                                    </div>
+
+                                    <div class="form-group">
+                                        <label for="lifeInterests">Interesses de Vida</label>
+                                        <textarea id="lifeInterests" name="lifeInterests" rows="2"
+                                            placeholder="Ex: Tecnologia, Viagens, Esportes, Música..."></textarea>
+                                        <small>Hobbies e interesses pessoais</small>
+                                    </div>
+
+                                    <h3 class="subsection-title">Perfil Comportamental</h3>
+
+                                    <div class="profile-grid">
+                                        <div class="form-group">
+                                            <label class="checkbox-label profile-check">
+                                                <input type="checkbox" name="profileTraits[]" value="Executor">
+                                                <span class="profile-tag">🎯 Executor</span>
+                                            </label>
+                                            <small>Foco em resultados, determinação</small>
+                                        </div>
+                                        <div class="form-group">
+                                            <label class="checkbox-label profile-check">
+                                                <input type="checkbox" name="profileTraits[]" value="Comunicador">
+                                                <span class="profile-tag">💬 Comunicador</span>
+                                            </label>
+                                            <small>Interação, persuasão, colaboração</small>
+                                        </div>
+                                        <div class="form-group">
+                                            <label class="checkbox-label profile-check">
+                                                <input type="checkbox" name="profileTraits[]" value="Planejador">
+                                                <span class="profile-tag">📋 Planejador</span>
+                                            </label>
+                                            <small>Organização, paciência</small>
+                                        </div>
+                                        <div class="form-group">
+                                            <label class="checkbox-label profile-check">
+                                                <input type="checkbox" name="profileTraits[]" value="Analista">
+                                                <span class="profile-tag">🔍 Analista</span>
+                                            </label>
+                                            <small>Precisão, atenção aos detalhes</small>
+                                        </div>
+                                    </div>
+
+                                    <div class="form-group">
+                                        <label for="profileDescription">Descrição do Perfil</label>
+                                        <textarea id="profileDescription" name="profileDescription" rows="3"
+                                            placeholder="Ex: Profissional focado em resultados, com forte capacidade de superação..."></textarea>
+                                    </div>
+
+                                    <h3 class="subsection-title">Valores</h3>
+
+                                    <div class="form-group">
+                                        <label for="values">Seus Valores</label>
+                                        <textarea id="values" name="values" rows="2"
+                                            placeholder="Ex: Integridade, Inovação, Trabalho em Equipe, Excelência..."></textarea>
+                                    </div>
+
+                                    <div class="form-group">
+                                        <label for="additionalInfo">Informações Adicionais</label>
+                                        <textarea id="additionalInfo" name="additionalInfo" rows="3"
+                                            placeholder="Ex: Disponibilidade para viagens, CNH categoria B..."></textarea>
+                                    </div>
+                                </div>
+
+                                <!-- Navigation Buttons -->
+                                <div class="form-navigation">
+                                    <button type="button" class="btn btn-secondary" id="prevBtn" style="display: none;">
+                                        ← Anterior
+                                    </button>
+                                    <button type="button" class="btn btn-primary" id="nextBtn">
+                                        Próximo →
+                                    </button>
+                                    <button type="button" class="btn btn-success" id="generateBtn"
+                                        style="display: none;">
+                                        📥 Gerar Currículo PDF
+                                    </button>
+                                </div>
+                            </form>
+                        </div>
+                    </section>
+
+                    <!-- Preview Section -->
+                    <section class="preview-section">
+                        <div class="preview-card">
+                            <div class="preview-header">
+                                <h3 class="preview-title">Prévia do Currículo</h3>
+                                <span class="template-badge" id="templateBadge">Moderno</span>
+                            </div>
+                            <div class="preview-content" id="previewContent">
+                                <div class="preview-placeholder">
+                                    <span class="preview-icon">👤</span>
+                                    <p>Preencha seus dados para visualizar a prévia</p>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+            </div>
+        </main>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <div class="logo">
+                    <span class="logo-icon">📄</span>
+                    <span class="logo-text">CV<span class="logo-highlight">Pro</span></span>
+                </div>
+                <p>Democratizando o acesso à empregabilidade.</p>
+            </div>
+            <div class="footer-links">
+                <a href="#landing">Início</a>
+                <a href="#features">Recursos</a>
+                <a href="#about">Sobre</a>
+                <a href="#contact">Contato</a>
+            </div>
+            <div class="footer-contact">
+                <p>Desenvolvido com ❤️</p>
+                <a href="mailto:romuloaraujo1901@gmail.com">📧 romuloaraujo1901@gmail.com</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 CVPro - Gerador de Currículo Gratuito | Seus dados nunca saem do seu navegador.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
